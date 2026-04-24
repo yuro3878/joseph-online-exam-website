@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Take your exam on Joseph Online Examination. Secure and easy online testing.">
+    <meta name="keywords" content="Joseph Online Examination, online exam, exam questions, student test">
+    <meta name="author" content="Joseph">
+    <title>Joseph Online Examination - Exam</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f6edea;
+            margin: 0;
+            padding: 0;
+        }
+
+        .container {
+            width: 50%;
+            margin: 50px auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0px 0px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        .question-box {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            background: #fafafa;
+        }
+
+        .question-box p {
+            font-size: 18px;
+            margin: 0 0 10px 0;
+        }
+
+        label {
+            display: block;
+            margin: 8px 0;
+            cursor: pointer;
+        }
+
+        .submit-btn {
+            margin-top: 20px;
+            width: 100%;
+            padding: 10px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .submit-btn:hover {
+            background: #0056b3;
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h2>Online Exam</h2>
+    <div class="container">
+        <form action="/exam" method="POST">
+            <div class="question-box">
+                <p>1. 2 + 2 = ?</p>
+                <label><input type="radio" name="q1" value="A"> A. 3</label>
+                <label><input type="radio" name="q1" value="B"> B. 4</label>
+                <label><input type="radio" name="q1" value="C"> C. 5</label>
+            </div>
+
+            <div class="question-box">
+                <p>2. Capital of Tanzania?</p>
+                <label><input type="radio" name="q2" value="A"> A. Njombe</label>
+                <label><input type="radio" name="q2" value="B"> B. Dodoma</label>
+                <label><input type="radio" name="q2" value="C"> C. Kampala</label>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
